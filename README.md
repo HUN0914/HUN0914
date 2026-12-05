@@ -1,6 +1,6 @@
 <div align="left"> 
     <h3 style="color: #c9d1d9;"> 🔗 Algorithm </h3>  
-    <a href="https://solved.ac/bkh0914/">
+    <a href="https://solved.ac/u/bkh0914/">
         <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=bkh0914" alt="Baekjoon solved.ac badge" />
     </a>
 </div>
